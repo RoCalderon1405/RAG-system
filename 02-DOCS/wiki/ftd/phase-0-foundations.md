@@ -26,5 +26,8 @@ The owner writes the code with guidance.
 - 2026-12-19: `uv run python` with `TestClient` returned `200 {'status': 'ok'}` for `/health`.
 - 2026-12-19: `uv run pytest` 1 passed; `mypy app tests` and `ruff check` clean.
 
+- 2026-12-19: review had no blocking findings; its 6 minor ones are fixed. 4 tests passed; mypy, ruff check and format clean.
+
 ## Next
-Owner creates `.env.example`; review, then first commit on the branch.
+Owner creates `.env.example` and confirms the first commit; then Compose and Makefile.
+From here the agent writes the boilerplate and explains it.
