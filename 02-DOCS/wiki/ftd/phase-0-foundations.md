@@ -16,7 +16,7 @@ The owner writes the code with guidance.
 ## Checklist
 - [x] uv project and dependencies (proof: `uv run` imports the app and its libraries)
 - [x] `/health` endpoint (proof: request returns 200 and `{"status":"ok"}`)
-- [ ] Settings and `.env.example` (proof: app starts reading them)
+- [x] Settings and `.env.example` (proof: app starts reading them)
 - [x] `/health` test (proof: `uv run pytest` passes)
 - [ ] Compose with api, Postgres, Redis, plus Makefile (proof: `make up`, services healthy)
 - [ ] pre-commit and CI (proof: green run on GitHub)
@@ -29,5 +29,6 @@ The owner writes the code with guidance.
 - 2026-12-19: review had no blocking findings; its 6 minor ones are fixed. 4 tests passed; mypy, ruff check and format clean.
 
 ## Next
-Owner creates `.env.example` and confirms the first commit; then Compose and Makefile.
+1. Editor still reports `import-not-found` for `app.main` when mypy runs from the repo root; CLI from `backend/` is clean.
+2. Compose (api, Postgres, Redis) and Makefile. Needs Docker Desktop running and `make` installed.
 From here the agent writes the boilerplate and explains it.
