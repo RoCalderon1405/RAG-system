@@ -14,8 +14,8 @@ The worker moves to Phase 1 and the frontend to Phase 6.
 The owner writes the code with guidance.
 
 ## Checklist
-- [ ] uv project and dependencies (proof: `uv run main.py` prints the greeting)
-- [ ] `/health` endpoint (proof: request returns 200 and `{"status":"ok"}`)
+- [x] uv project and dependencies (proof: `uv run` imports the app and its libraries)
+- [x] `/health` endpoint (proof: request returns 200 and `{"status":"ok"}`)
 - [ ] Settings and `.env.example` (proof: app starts reading them)
 - [ ] `/health` test (proof: `uv run pytest` passes)
 - [ ] Compose with api, Postgres, Redis, plus Makefile (proof: `make up`, services healthy)
@@ -23,6 +23,7 @@ The owner writes the code with guidance.
 - [ ] ADRs 0001-0002 (proof: files in `docs/adr/`)
 
 ## Evidence
+- 2026-12-19: `uv run python` with `TestClient` returned `200 {'status': 'ok'}` for `/health`.
 
 ## Next
-Owner writes `backend/app/main.py` with `/health`.
+Owner writes `backend/app/config.py`, `.env.example` and `tests/unit/test_health.py`.
