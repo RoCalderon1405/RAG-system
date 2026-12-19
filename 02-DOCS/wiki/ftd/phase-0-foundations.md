@@ -1,0 +1,28 @@
+---
+author: RoCalderon1405
+branch: feat/phase-0-foundations
+status: in-progress
+---
+# Phase 0: Foundations
+
+## Intent
+A walking skeleton: an API that starts, reaches its database, has tests and runs CI.
+
+## Scope
+FastAPI, Postgres with pgvector, Redis, tooling, CI, ADRs 0001-0002.
+The worker moves to Phase 1 and the frontend to Phase 6.
+The owner writes the code with guidance.
+
+## Checklist
+- [ ] uv project and dependencies (proof: `uv run main.py` prints the greeting)
+- [ ] `/health` endpoint (proof: request returns 200 and `{"status":"ok"}`)
+- [ ] Settings and `.env.example` (proof: app starts reading them)
+- [ ] `/health` test (proof: `uv run pytest` passes)
+- [ ] Compose with api, Postgres, Redis, plus Makefile (proof: `make up`, services healthy)
+- [ ] pre-commit and CI (proof: green run on GitHub)
+- [ ] ADRs 0001-0002 (proof: files in `docs/adr/`)
+
+## Evidence
+
+## Next
+Owner writes `backend/app/main.py` with `/health`.
