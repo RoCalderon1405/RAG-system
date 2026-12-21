@@ -6,13 +6,13 @@ tags: [sdd, spec]
 timestamp: 2026-12-21T12:00:00Z
 topic: sdd
 slug: phase-0-foundations
-status: draft
+status: approved
 branch: feat/phase-0-foundations
 ---
 
 # Spec — Phase 0 foundations
 
-> Slug: `phase-0-foundations` · Status: draft · Created: 2026-12-21
+> Slug: `phase-0-foundations` · Status: approved · Created: 2026-12-21
 > Inherits: [constitution](../constitution.md) (draft, ratifies nothing; constraints come from `CLAUDE.md`)
 
 ## Problem & why
@@ -97,3 +97,4 @@ as a review-after item in the decision queue.
 
 ## Revisions
 - 2026-12-21 — Objeción registrada y superada por el dueño: la spec es retroactiva (pasos 1 a 4 ya construidos), así que no revisa la intención antes del código. Se mantiene porque documenta alcance y recortes para defender el proyecto. El dueño eligió escribirla en lugar de apagar el gate.
+- 2026-12-21 — Aprobada por el dueño, aprobación por fases. Aclaró que "frontend fase 6" es la interfaz React del roadmap y queda fuera de esta fase. Sin `clarify` aparte: los huecos ya están tipados en Points to clarify.
