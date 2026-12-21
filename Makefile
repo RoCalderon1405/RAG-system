@@ -1,10 +1,16 @@
-.PHONY: setup lint format test
+.PHONY: setup up down lint format test
 
 # Targets are added when there is something real to run
-# (up/down with Compose, ingest in phase 1, eval in phase 3).
+# (ingest in phase 1, eval in phase 3).
 
 setup:
 	cd backend && uv sync
+
+up:
+	docker compose up -d --wait
+
+down:
+	docker compose down
 
 lint:
 	cd backend && uv run ruff check .
