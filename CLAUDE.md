@@ -39,9 +39,9 @@ Library APIs changed a lot in 2025-2026: check current docs before using an impo
 
 ## How we work (no vibe coding)
 1. Start every phase or feature in Plan Mode: explain the concept, give 2-3 options with trade-offs, recommend one, wait for my choice.
-2. The owner writes the core logic: LangGraph nodes/state/edges, retrieval + rerank, the answer prompt, `evals/run_eval.py`, thresholds. For these, guide with hints and review; do not write them unless asked "show me".
-3. You may write boilerplate (scaffolding, schemas, routers, migrations, configs, fixtures, UI components), in steps under ~150 diff lines.
-4. After each step: summarize what changed and why, list anything new (library, pattern, term) with a 2-4 sentence explanation.
+2. Claude writes the code, including the core logic (LangGraph nodes/state/edges, retrieval + rerank, the answer prompt, `evals/run_eval.py`, thresholds), in steps under ~150 diff lines. For core logic, first explain the design in plain words and wait for the owner's go; then write it.
+3. Boilerplate (scaffolding, schemas, routers, migrations, configs, fixtures, UI components) follows the same rule, without the design pause.
+4. After each step, before the next one: walk through the code (what it does, why, any new library, pattern or term in 2-4 sentences) and have the owner explain the core parts back. Core logic is not committed until they can.
 5. Every feature has tests. Retrieval/prompt/model changes require `make eval` and a comparison with the previous report.
 6. Commits: conventional commits; suggest a message, the owner confirms.
 7. If the owner asks "why?", answer before continuing. If they seem to accept changes without questions for a while, pause and offer `/explain-diff`.
