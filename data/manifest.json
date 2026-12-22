@@ -1,0 +1,18 @@
+[
+  {
+    "file": "steo/steo_2026-11.pdf",
+    "url": "https://www.eia.gov/outlooks/steo/archives/nov26.pdf",
+    "report": "steo",
+    "edition": "2026-11",
+    "downloaded_on": "2026-12-22",
+    "sha256": "69f55c7c37f96490a76e0ae3ca189d9ee5257ca1e343f062e515b8268588c417"
+  },
+  {
+    "file": "steo/steo_2026-12.pdf",
+    "url": "https://www.eia.gov/outlooks/steo/archives/dec26.pdf",
+    "report": "steo",
+    "edition": "2026-12",
+    "downloaded_on": "2026-12-22",
+    "sha256": "c7ae559c6b1793a3e39ed30a0ffae867df4e5b56a705239eb51d8c2d7adfe2d5"
+  }
+]
