@@ -1,20 +1,16 @@
-# Roadmap (target: demo live 2027-01-15, applying from 2027-01-12)
+# Roadmap
 
-| Week | Dates | Phases | Done when |
-|---|---|---|---|
-| 1 | Dec 19-24 | 0 Foundations · 1 Ingestion · 2 Naive RAG | A PDF goes in, `/chat` streams a cited answer, `make test` green in CI |
-| 2 | Dec 26-31 | 3 Evaluation · 4 Hybrid search + reranker | Baseline and improved scores in README |
-| 3 | Jan 2-8 | 5 LangGraph agent · 6 React UI + feedback | Agent traced in LangSmith, scores hold, UI works end to end |
-| 4 | Jan 9-15 | 7 Deploy (Railway/Fly), CI eval gate, README, demo video | Public demo link; owner can whiteboard the system without notes |
+| Phase | Scope | Done when |
+|---|---|---|
+| 0. Foundations | Monorepo, API skeleton, local Postgres + pgvector and Redis, one-command checks, CI | Checks pass on a clean machine |
+| 1. Ingestion | Corpus download, PDF and table parsing, chunks with edition metadata, embeddings, background worker | A report goes in and its chunks can be searched |
+| 2. Question answering | Vector retrieval, grounded prompt with citations, streaming `/chat` endpoint | `/chat` streams a cited answer |
+| 3. Evaluation | Versioned golden dataset, Ragas metrics, LangSmith experiments, thresholds | `make eval` reports a baseline |
+| 4. Retrieval quality | Vector + BM25 with rank fusion, reranker, query rewriting | Each change is measured against the baseline |
+| 5. Agent | LangGraph flow: route, retrieve, grade, generate, grounding check | Runs are traced and scores hold |
+| 6. Interface | React chat, citations panel, upload page, feedback, rate limiting | The full flow works in the browser |
+| 7. Deployment | Hosted demo, evaluation gate in CI, results and architecture docs | Public demo is live |
 
-After launch: Terraform on AWS, golden_v2 from user feedback, blog post on what moved the scores.
+Target for the public demo: January 2027.
 
-## Phase details
-0. Monorepo, uv, Compose (postgres+pgvector, redis, api, worker, frontend), Makefile, ruff/mypy/pre-commit, CI, ADR 0001-0002, /health.
-1. `make download-corpus` (`data/README.md`), ADR choosing the PDF/table parser (Docling vs pdfplumber, tested on 10 tables), text + table chunks with edition metadata, Ollama embeddings (768 dims), pgvector schema + HNSW, arq worker, idempotent hashing. Start with STEO; add MER tables in week 2.
-2. Top-k retrieval, grounded prompt with citations, SSE `/chat`.
-3. golden_v1 (Ragas TestsetGenerator + manual review + unanswerables), Ragas metrics, LangSmith experiments, `make eval`, thresholds.
-4. Hybrid (vector + BM25, reciprocal rank fusion), reranker, query rewriting. Measure each change.
-5. LangGraph: route → retrieve → grade → generate → grounding check with retry.
-6. React chat, citations panel, upload page, thumbs feedback to LangSmith, basic input guardrails, auth + rate limit.
-7. Deploy, eval PR comment in CI, README with results table, architecture doc, demo video.
+Later: infrastructure as code on AWS, and a second golden dataset built from user feedback.
