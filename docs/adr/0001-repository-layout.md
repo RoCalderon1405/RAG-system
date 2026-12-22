@@ -5,14 +5,14 @@
 
 ## Context
 The project has a Python backend, a React frontend (phase 6), evaluation scripts, a versioned golden dataset and docs.
-One person builds and maintains it. It is a small portfolio project, not a product with many users or teams.
+It is a small system with a single maintainer and no parts that are released separately.
 
 ## Options considered
 1. One repository (monorepo): one place for code, tests and docs / CI has to cover every part, and the history mixes them.
 2. One repository per part: independent versions and releases / changes that cross parts need coordinated pull requests.
 
 ## Decision
-We chose one repository because it gives the owner more control and keeps the project simple.
+We chose one repository because it gives more control and keeps the project simple.
 With everything in one place, the tests are easier to keep under control.
 Microservices, micro-frontends and multiple databases are not needed now and are not planned, so there are no independent parts that would justify separate repositories.
 

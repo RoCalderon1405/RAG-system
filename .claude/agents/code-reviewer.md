@@ -1,6 +1,6 @@
 ---
 name: code-reviewer
-description: Reviews uncommitted changes against CLAUDE.md and .claude/rules before a commit. Use proactively when a feature is finished, before /explain-diff.
+description: Reviews uncommitted changes against CLAUDE.md and .claude/rules before a commit. Use proactively when a feature is finished.
 tools: Read, Grep, Glob, Bash
 model: sonnet
 ---
