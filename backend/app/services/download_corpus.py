@@ -1,9 +1,8 @@
-import hashlib
 from collections.abc import Callable, Sequence
 from datetime import date
 from pathlib import Path
 
-from app.domain.corpus import ManifestEntry, ManifestStore, ReportSource
+from app.domain.corpus import ManifestEntry, ManifestStore, ReportSource, fingerprint
 
 
 def download_corpus(
@@ -20,7 +19,7 @@ def download_corpus(
     for source in sources:
         path = corpus_dir / source.file
         recorded = manifest.get(source.file)
-        if recorded and path.exists() and _sha256(path.read_bytes()) == recorded.sha256:
+        if recorded and path.exists() and fingerprint(path.read_bytes()) == recorded.sha256:
             results[source.file] = "unchanged"
             continue
 
@@ -34,7 +33,7 @@ def download_corpus(
             results[source.file] = "failed: the response is not a PDF"
             continue
         # The manifest is the reference: a different file is never accepted silently.
-        if recorded and _sha256(content) != recorded.sha256:
+        if recorded and fingerprint(content) != recorded.sha256:
             results[source.file] = "failed: the content differs from the manifest"
             continue
 
@@ -47,13 +46,9 @@ def download_corpus(
                 report=source.report,
                 edition=source.edition,
                 downloaded_on=today.isoformat(),
-                sha256=_sha256(content),
+                sha256=fingerprint(content),
             )
         results[source.file] = "downloaded"
 
     store.write(manifest)
     return results
-
-
-def _sha256(content: bytes) -> str:
-    return hashlib.sha256(content).hexdigest()

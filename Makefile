@@ -1,4 +1,4 @@
-.PHONY: setup up down download-corpus lint format test
+.PHONY: setup up down download-corpus check-corpus lint format test
 
 # Targets are added when there is something real to run
 # (ingest in phase 1, eval in phase 3).
@@ -15,6 +15,10 @@ down:
 # Downloads the EIA reports to data/corpus/ and records them in data/manifest.json.
 download-corpus:
 	cd backend && uv run python -m app.cli.download_corpus
+
+# Reports each file as valid, missing, different or not in the manifest.
+check-corpus:
+	cd backend && uv run python -m app.cli.check_corpus
 
 lint:
 	cd backend && uv run ruff check .

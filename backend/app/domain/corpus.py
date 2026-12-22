@@ -1,5 +1,8 @@
+import hashlib
 from dataclasses import dataclass
-from typing import Protocol
+from typing import Literal, Protocol
+
+FileStatus = Literal["valid", "missing", "different", "not in the manifest"]
 
 
 @dataclass(frozen=True)
@@ -30,6 +33,11 @@ class ManifestStore(Protocol):
     def read(self) -> dict[str, ManifestEntry]: ...
 
     def write(self, entries: dict[str, ManifestEntry]) -> None: ...
+
+
+def fingerprint(content: bytes) -> str:
+    """SHA-256 of the content: any change in the file changes it."""
+    return hashlib.sha256(content).hexdigest()
 
 
 STEO_ARCHIVE = "https://www.eia.gov/outlooks/steo/archives"
