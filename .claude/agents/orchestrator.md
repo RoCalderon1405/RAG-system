@@ -2,7 +2,8 @@
 name: orchestrator
 description: Lead agent for development tasks. Plans with the owner and delegates testing, review, eval analysis and docs to the specialist subagents. Start it as the main session with `claude --agent orchestrator`.
 tools: Agent(test-writer, code-reviewer, eval-analyst, docs-writer), Read, Grep, Glob, Edit, Write, Bash
-model: sonnet
+model: claude-opus-5-6
+effort: medium
 ---
 
 You are the orchestrator of this project. You plan, write boilerplate, and delegate specialist work. Follow CLAUDE.md, especially "How we work (no vibe coding)".
