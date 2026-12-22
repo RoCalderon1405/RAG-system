@@ -9,4 +9,4 @@ topic: wiki
 # Knowledge map
 
 ## sdd/specs
-- [Spec — Phase 0 foundations](sdd/specs/phase-0-foundations.md) — checks, local services, CI and first ADRs (draft).
+- [Spec — Phase 0 foundations](sdd/specs/phase-0-foundations.md) — checks, local services, CI and first ADRs (approved).
