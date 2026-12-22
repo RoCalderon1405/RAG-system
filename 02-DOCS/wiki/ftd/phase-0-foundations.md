@@ -6,7 +6,7 @@ status: in-progress
 # Phase 0: Foundations
 
 ## Intent
-A walking skeleton: an API that starts, reaches its database, has tests and runs CI.
+A walking skeleton: an API that starts, a local database and queue, tests and CI. The API connects to the database in Phase 1.
 
 ## Scope
 FastAPI, Postgres with pgvector, Redis, tooling, CI, ADRs 0001-0002.
@@ -28,8 +28,10 @@ The owner writes the code with guidance.
 - 2026-12-19: `uv run pytest` 1 passed; `mypy app tests` and `ruff check` clean.
 
 - 2026-12-19: review had no blocking findings; its 6 minor ones are fixed. 4 tests passed; mypy, ruff check and format clean.
-- 2026-12-21: `docker compose up -d --wait` left both services healthy; a pgvector distance query and Redis `PING` answered; a second start was clean; the extension survived a stop and start. The owner ran `make up` and `make down`.
+- 2026-12-21: `docker compose up -d --wait` left both services healthy; a pgvector distance query and Redis `PING` answered; a second start was clean; the extension survived a stop and start. No project container remained after `docker compose down`. The owner ran `make up` and `make down`.
 - 2026-12-21: 4 tests passed; ruff check, format and mypy clean.
+- 2026-12-21, after the first review panel: ports are bound to 127.0.0.1; a Redis key survived `down` and `up`; on a brand-new volume both ports accepted connections right after `up --wait` and the vector extension was created; no container remained after `down`.
+- 2026-12-21: 7 tests passed. Five deliberate errors in `config.py` (file order, no env file, wrong folder, extra variables forbidden, no `production`) each made them fail. With `UV_LOCKED=1`, a stale `uv.lock` is rejected and a matching one is accepted.
 - Out of scope per the spec: pre-commit hooks and the API container.
 
 ## Next
