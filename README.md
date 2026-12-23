@@ -52,6 +52,7 @@ Checks, from the repository root: `make lint` and `make test`. Stop the services
 
 - [One repository for the whole project](docs/adr/0001-repository-layout.md)
 - [Vectors stored in PostgreSQL with pgvector](docs/adr/0002-vector-storage.md)
+- [PDF reader chosen by measurement: pdfplumber with column rules](docs/adr/0003-pdf-reader.md)
 
 ## Data
 

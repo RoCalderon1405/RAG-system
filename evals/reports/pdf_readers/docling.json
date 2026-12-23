@@ -1,0 +1,149 @@
+{
+  "reader": "docling",
+  "package": "docling 2.159.1",
+  "cells": 200,
+  "correct": 165,
+  "accuracy": 0.825,
+  "seconds_per_page": 43.8,
+  "peak_memory_mb": 2366,
+  "tables": {
+    "dec-1-hormuz": {
+      "cells": 20,
+      "seconds": 20.3,
+      "correct": 20,
+      "wrong": [],
+      "missing": [],
+      "no_heading": [],
+      "no_unit": []
+    },
+    "dec-2-prices": {
+      "cells": 20,
+      "seconds": 49.2,
+      "correct": 19,
+      "wrong": [],
+      "missing": [
+        "Crude Oil | U.S. Refiner Average Acquisition Cost | 2027 Q4: no column"
+      ],
+      "no_heading": [
+        "U.S. Liquid Fuels > Wholesale Petroleum Product Prices | Gasoline | 2025 Q1",
+        "U.S. Liquid Fuels > Wholesale Petroleum Product Prices | Gasoline | 2026 Q3",
+        "U.S. Liquid Fuels > Wholesale Petroleum Product Prices | No. 6 Residual Fuel Oil (a) | 2026 Q4"
+      ],
+      "no_unit": []
+    },
+    "dec-4a-petroleum": {
+      "cells": 20,
+      "seconds": 80.5,
+      "correct": 12,
+      "wrong": [
+        "Supply > Petroleum product net imports (d) | Residual fuel oil | 2026 Q3: expected -0.01, got 24.3"
+      ],
+      "missing": [
+        "Supply | Petroleum product net imports (d) | 2026 Q3: no row",
+        "Consumption | Residual fuel oil | 2025 Q4: no row",
+        " | Total petroleum and other liquid fuels net imports (d) | 2025 Q1: expected -2.76, empty",
+        " | Total petroleum and other liquid fuels net imports (d) | 2026 Q2: expected -5.51, empty",
+        "End-of-period inventories | Residual fuel oil | 2027 Q4: no row",
+        "End-of-period inventories | Crude oil in SPR (e) | 2025 Q1: no row",
+        "End-of-period inventories | Crude oil in SPR (e) | 2027: no row"
+      ],
+      "no_heading": [
+        "Supply > Petroleum product net imports (d) | Residual fuel oil | 2026 Q3"
+      ],
+      "no_unit": []
+    },
+    "dec-10a-drilling": {
+      "cells": 22,
+      "seconds": 82.5,
+      "correct": 0,
+      "wrong": [],
+      "missing": [
+        "Active rigs | Appalachia region | 2025 Q1: no column",
+        "Active rigs | Appalachia region | 2026 Q4: no column",
+        "Active rigs | Appalachia region | 2025: no column",
+        "Active rigs | Permian region | 2026 Q3: no column",
+        "New wells drilled | Permian region | 2025 Q1: no column",
+        "New wells drilled | Permian region | 2025: no column",
+        "New wells drilled per rig | Eagle Ford region | 2026 Q1: no column",
+        "New wells drilled per rig | Rest of Lower 48 States, excluding GOA | 2025: no column",
+        "New wells completed | Haynesville region | 2026 Q2: no column",
+        "Cumulative drilled but uncompleted wells | Bakken region | 2027 Q1: no column",
+        "Cumulative drilled but uncompleted wells | Rest of Lower 48 States, excluding GOA | 2026 Q1: no column",
+        "Crude oil production from newly completed wells, one-year trend | Haynesville region | 2025 Q1: no column",
+        "Crude oil production from newly completed wells, one-year trend | Permian region | 2026 Q3: no column",
+        "Crude oil production from newly completed wells per rig, one-year trend | Bakken region | 2026 Q2: no column",
+        "Existing crude oil production change, one-year trend | Haynesville region | 2026 Q3: no column",
+        "Existing crude oil production change, one-year trend | Permian region | 2025 Q1: no column",
+        "Natural gas production from newly completed wells, one-year trend | Appalachia region | 2025 Q1: no column",
+        "Natural gas production from newly completed wells per rig, one-year trend | Haynesville region | 2025 Q2: no column",
+        "Existing natural gas production change, one-year trend | Appalachia region | 2026 Q2: no column",
+        "Existing natural gas production change, one-year trend | Appalachia region | 2025: no column",
+        "Existing natural gas production change, one-year trend | Rest of Lower 48 States, excluding GOA | 2025 Q1: no column",
+        "Existing natural gas production change, one-year trend | Rest of Lower 48 States, excluding GOA | 2027: no column"
+      ],
+      "no_heading": [],
+      "no_unit": []
+    },
+    "dec-a2-futures": {
+      "cells": 18,
+      "seconds": 4.2,
+      "correct": 18,
+      "wrong": [],
+      "missing": [],
+      "no_heading": [],
+      "no_unit": []
+    },
+    "nov-notable": {
+      "cells": 20,
+      "seconds": 5.1,
+      "correct": 20,
+      "wrong": [],
+      "missing": [],
+      "no_heading": [],
+      "no_unit": []
+    },
+    "nov-1-summary": {
+      "cells": 20,
+      "seconds": 33.5,
+      "correct": 18,
+      "wrong": [],
+      "missing": [
+        "Weather | U.S. Heating Degree-Days | 2025 Q3: no row",
+        "Weather | U.S. Cooling Degree-Days | 2027: no row"
+      ],
+      "no_heading": [],
+      "no_unit": []
+    },
+    "nov-3a-world": {
+      "cells": 20,
+      "seconds": 44.4,
+      "correct": 20,
+      "wrong": [],
+      "missing": [],
+      "no_heading": [],
+      "no_unit": []
+    },
+    "nov-7a-electricity": {
+      "cells": 20,
+      "seconds": 66.7,
+      "correct": 18,
+      "wrong": [
+        "Prices > Wholesale electricity prices | Southwest index, Palo Verde | 2025 Q1: expected 27.88, got 53.72 27.88"
+      ],
+      "missing": [
+        "Prices > Wholesale electricity prices | ISO-NE Internal hub | 2026 Q1: no row"
+      ],
+      "no_heading": [],
+      "no_unit": []
+    },
+    "nov-7e-capacity": {
+      "cells": 20,
+      "seconds": 51.8,
+      "correct": 20,
+      "wrong": [],
+      "missing": [],
+      "no_heading": [],
+      "no_unit": []
+    }
+  }
+}

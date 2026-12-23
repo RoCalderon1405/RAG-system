@@ -1,0 +1,101 @@
+{
+  "reader": "pdfplumber-aligned",
+  "package": "pdfplumber 0.11.11",
+  "cells": 200,
+  "correct": 200,
+  "accuracy": 1.0,
+  "seconds_per_page": 0.5,
+  "peak_memory_mb": 81,
+  "tables": {
+    "dec-1-hormuz": {
+      "cells": 20,
+      "seconds": 0.5,
+      "correct": 20,
+      "wrong": [],
+      "missing": [],
+      "no_heading": [],
+      "no_unit": []
+    },
+    "dec-2-prices": {
+      "cells": 20,
+      "seconds": 0.5,
+      "correct": 20,
+      "wrong": [],
+      "missing": [],
+      "no_heading": [],
+      "no_unit": []
+    },
+    "dec-4a-petroleum": {
+      "cells": 20,
+      "seconds": 0.7,
+      "correct": 20,
+      "wrong": [],
+      "missing": [],
+      "no_heading": [],
+      "no_unit": []
+    },
+    "dec-10a-drilling": {
+      "cells": 22,
+      "seconds": 1.0,
+      "correct": 22,
+      "wrong": [],
+      "missing": [],
+      "no_heading": [],
+      "no_unit": []
+    },
+    "dec-a2-futures": {
+      "cells": 18,
+      "seconds": 0.2,
+      "correct": 18,
+      "wrong": [],
+      "missing": [],
+      "no_heading": [],
+      "no_unit": []
+    },
+    "nov-notable": {
+      "cells": 20,
+      "seconds": 0.2,
+      "correct": 20,
+      "wrong": [],
+      "missing": [],
+      "no_heading": [],
+      "no_unit": []
+    },
+    "nov-1-summary": {
+      "cells": 20,
+      "seconds": 0.4,
+      "correct": 20,
+      "wrong": [],
+      "missing": [],
+      "no_heading": [],
+      "no_unit": []
+    },
+    "nov-3a-world": {
+      "cells": 20,
+      "seconds": 0.5,
+      "correct": 20,
+      "wrong": [],
+      "missing": [],
+      "no_heading": [],
+      "no_unit": []
+    },
+    "nov-7a-electricity": {
+      "cells": 20,
+      "seconds": 0.5,
+      "correct": 20,
+      "wrong": [],
+      "missing": [],
+      "no_heading": [],
+      "no_unit": []
+    },
+    "nov-7e-capacity": {
+      "cells": 20,
+      "seconds": 0.4,
+      "correct": 20,
+      "wrong": [],
+      "missing": [],
+      "no_heading": [],
+      "no_unit": []
+    }
+  }
+}
