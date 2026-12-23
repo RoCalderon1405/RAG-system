@@ -2,19 +2,35 @@
   "permissions": {
     "deny": [
       "Read(./.env)",
-      "Read(./.env.*)",
+      "Read(./.env.local)",
+      "Read(./.env.ci)",
+      "Read(./.env.production)",
+      "Read(./backend/.env)",
+      "Read(./backend/.env.local)",
+      "Read(./backend/.env.ci)",
+      "Read(./backend/.env.production)",
       "Edit(./.env)",
-      "Edit(./.env.*)"
+      "Edit(./.env.local)",
+      "Edit(./.env.ci)",
+      "Edit(./.env.production)",
+      "Edit(./backend/.env)",
+      "Edit(./backend/.env.local)",
+      "Edit(./backend/.env.ci)",
+      "Edit(./backend/.env.production)"
     ],
     "allow": [
-      "Bash(git commit *)",
-      "Bash(git push *)",
       "Bash(gh pr create *)",
-      "PowerShell(git commit *)",
-      "PowerShell(git push *)",
       "PowerShell(gh pr create *)"
     ],
     "ask": [
+      "Bash(git commit *)",
+      "Bash(git push *)",
+      "PowerShell(git commit *)",
+      "PowerShell(git push *)",
+      "Bash(git -C *)",
+      "Bash(git -c *)",
+      "PowerShell(git -C *)",
+      "PowerShell(git -c *)",
       "Bash(git push --force*)",
       "Bash(git push -f*)",
       "Bash(git push * --force*)",
@@ -32,7 +48,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "f=$(jq -r '.tool_input.file_path // empty'); case \"$f\" in *.py) uvx ruff format \"$f\" >/dev/null 2>&1; uvx ruff check --fix \"$f\" >/dev/null 2>&1 ;; esac; exit 0"
+            "command": "uv run --frozen --project \"${CLAUDE_PROJECT_DIR}/backend\" python \"${CLAUDE_PROJECT_DIR}/.claude/hooks/format_python.py\""
           }
         ]
       },
