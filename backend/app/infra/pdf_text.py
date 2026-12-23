@@ -74,11 +74,11 @@ def _add_line(section: Section, text: str, page: int, gap: float | None) -> Sect
     """Continue the last paragraph or start a new one."""
     done = section.paragraphs
     if not done or text.startswith(BULLET) or _starts_paragraph(done[-1].text, gap):
-        new = Paragraph(text.removeprefix(BULLET).strip(), page)
+        new = Paragraph(text.removeprefix(BULLET).strip(), page, page)
         return Section(section.title, section.subtitle, (*done, new))
     last = done[-1]
     space = "" if last.text.endswith("-") else " "  # "shut-" + "ins"
-    joined = Paragraph(f"{last.text}{space}{text}", last.page)
+    joined = Paragraph(f"{last.text}{space}{text}", last.page, page)
     return Section(section.title, section.subtitle, (*done[:-1], joined))
 
 

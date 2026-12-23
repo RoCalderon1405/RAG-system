@@ -135,7 +135,7 @@ def _row(line: Line, edges: list[float]) -> TableRow:
     limit = min((v["x0"] for v in values.values()), default=float("inf"))
     label = clean(" ".join(w["text"] for w in line if w["x0"] < limit))
     cells = tuple(values[i]["text"] if i in values else "" for i in range(len(edges)))
-    return TableRow(label, cells if values else ())
+    return TableRow(label, cells if values else (), line[0]["x0"])
 
 
 def _join_names(rows: list[TableRow]) -> list[TableRow]:
@@ -144,7 +144,8 @@ def _join_names(rows: list[TableRow]) -> list[TableRow]:
     for row in rows:
         above = joined[-1] if joined and not joined[-1].values else None
         if above and _continues(above.label, row):
-            joined[-1] = TableRow(f"{above.label} {row.label}".strip(), row.values)
+            label = f"{above.label} {row.label}".strip()
+            joined[-1] = TableRow(label, row.values, above.indent)
         else:
             joined.append(row)
     return joined

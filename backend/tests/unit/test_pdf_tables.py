@@ -125,3 +125,9 @@ def test_nested_subheadings_stay_apart() -> None:
     )
 
     assert [row.label for row in table.rows[-3:-1]] == ["Gas (per unit)", "Retail Prices"]
+
+
+def test_rows_keep_their_indent() -> None:
+    table = read(*PRICES, "  Propane ..........       90.10 91.20   92.30 93.40")
+
+    assert [row.indent for row in table.rows] == [0, 0, 0, 2 * CHAR]

@@ -1,10 +1,12 @@
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 
 
 @dataclass(frozen=True)
 class TableRow:
     label: str
     values: tuple[str, ...]  # one per column, "" when the cell is empty; no values: a subheading
+    # Left edge of the label in points: a deeper row belongs to the row above it.
+    indent: float = field(default=0.0, compare=False)
 
 
 @dataclass(frozen=True)
@@ -20,6 +22,7 @@ class Table:
 class Paragraph:
     text: str
     page: int  # page where it starts
+    last_page: int
 
 
 @dataclass(frozen=True)

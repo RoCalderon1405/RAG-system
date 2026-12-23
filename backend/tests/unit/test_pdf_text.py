@@ -31,8 +31,8 @@ def paragraphs(*pages: list[SizedWord]) -> tuple[Paragraph, ...]:
 def test_paragraphs_keep_their_section_subsection_and_page() -> None:
     words = GAS + line("Intro.", 115) + PRICES + line("Prices fall", 145) + line("in 2027.", 160)
     assert build_sections([(9, words)]) == [
-        Section("Natural Gas", "", (Paragraph("Intro.", 9),)),
-        Section("Natural Gas", "Gas prices", (Paragraph("Prices fall in 2027.", 9),)),
+        Section("Natural Gas", "", (Paragraph("Intro.", 9, 9),)),
+        Section("Natural Gas", "Gas prices", (Paragraph("Prices fall in 2027.", 9, 9),)),
     ]
 
 
@@ -41,23 +41,23 @@ def test_a_wider_gap_or_a_bullet_starts_a_paragraph() -> None:
     assert [p.text for p in paragraphs(words)] == ["One.", "Two.", "Three."]
 
 
-def test_a_sentence_cut_by_a_page_cites_the_page_where_it_starts() -> None:
+def test_a_sentence_cut_by_a_page_cites_both_pages() -> None:
     first = GAS + line("Prices will", 700)
-    assert paragraphs(first, line("fall.", 90)) == (Paragraph("Prices will fall.", 9),)
+    assert paragraphs(first, line("fall.", 90)) == (Paragraph("Prices will fall.", 9, 10),)
 
 
 def test_a_finished_sentence_does_not_join_the_next_page() -> None:
     first = GAS + line("Prices fall.", 700)
     second = line("Demand grows.", 90)
     assert paragraphs(first, second) == (
-        Paragraph("Prices fall.", 9),
-        Paragraph("Demand grows.", 10),
+        Paragraph("Prices fall.", 9, 9),
+        Paragraph("Demand grows.", 10, 10),
     )
 
 
 def test_a_sentence_continues_after_a_chart() -> None:
     words = GAS + line("Prices will", 125) + line("chart label", 250, 6.5) + line("fall.", 400)
-    assert paragraphs(words) == (Paragraph("Prices will fall.", 9),)
+    assert paragraphs(words) == (Paragraph("Prices will fall.", 9, 9),)
 
 
 def test_page_dates_captions_tables_and_footers_are_not_prose() -> None:
@@ -69,7 +69,7 @@ def test_page_dates_captions_tables_and_footers_are_not_prose() -> None:
         + line("Outlook 9", 756, 8)
     )
     next_page = line("December 2026", 49)
-    assert paragraphs(words, next_page) == (Paragraph("Prices fall.", 9),)
+    assert paragraphs(words, next_page) == (Paragraph("Prices fall.", 9, 9),)
 
 
 def test_the_small_2_of_co2_and_a_hyphen_at_the_line_end_are_joined() -> None:
