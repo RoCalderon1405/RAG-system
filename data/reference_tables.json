@@ -1,0 +1,1618 @@
+[
+  {
+    "id": "dec-1-hormuz",
+    "edition": "2026-12",
+    "page": 5,
+    "title": "Table 1. Estimated Strait of Hormuz closure-related disruptions in crude oil production",
+    "columns": [
+      "Production Feb-26",
+      "Estimated shut-ins Mar–Oct-26 average",
+      "Estimated shut-ins Oct-26",
+      "Estimated shut-ins Nov-26",
+      "Forecast shut-ins Dec-26",
+      "Forecast shut-ins 1H27",
+      "Forecast shut-ins 2H27"
+    ],
+    "cells": [
+      {
+        "section": "",
+        "row": "Kuwait",
+        "column": "Production Feb-26",
+        "value": "2,560",
+        "unit": "thousand barrels per day"
+      },
+      {
+        "section": "",
+        "row": "Kuwait",
+        "column": "Estimated shut-ins Mar–Oct-26 average",
+        "value": "1,146",
+        "unit": "thousand barrels per day"
+      },
+      {
+        "section": "",
+        "row": "Kuwait",
+        "column": "Estimated shut-ins Oct-26",
+        "value": "500",
+        "unit": "thousand barrels per day"
+      },
+      {
+        "section": "",
+        "row": "Kuwait",
+        "column": "Estimated shut-ins Nov-26",
+        "value": "650",
+        "unit": "thousand barrels per day"
+      },
+      {
+        "section": "",
+        "row": "UAE",
+        "column": "Production Feb-26",
+        "value": "3,600",
+        "unit": "thousand barrels per day"
+      },
+      {
+        "section": "",
+        "row": "UAE",
+        "column": "Estimated shut-ins Mar–Oct-26 average",
+        "value": "388",
+        "unit": "thousand barrels per day"
+      },
+      {
+        "section": "",
+        "row": "Iran",
+        "column": "Estimated shut-ins Oct-26",
+        "value": "1,100",
+        "unit": "thousand barrels per day"
+      },
+      {
+        "section": "",
+        "row": "Iran",
+        "column": "Estimated shut-ins Nov-26",
+        "value": "1,100",
+        "unit": "thousand barrels per day"
+      },
+      {
+        "section": "",
+        "row": "Iraq",
+        "column": "Production Feb-26",
+        "value": "4,400",
+        "unit": "thousand barrels per day"
+      },
+      {
+        "section": "",
+        "row": "Iraq",
+        "column": "Estimated shut-ins Mar–Oct-26 average",
+        "value": "1,794",
+        "unit": "thousand barrels per day"
+      },
+      {
+        "section": "",
+        "row": "Iraq",
+        "column": "Estimated shut-ins Oct-26",
+        "value": "0",
+        "unit": "thousand barrels per day"
+      },
+      {
+        "section": "",
+        "row": "Qatar",
+        "column": "Production Feb-26",
+        "value": "557",
+        "unit": "thousand barrels per day"
+      },
+      {
+        "section": "",
+        "row": "Qatar",
+        "column": "Estimated shut-ins Nov-26",
+        "value": "100",
+        "unit": "thousand barrels per day"
+      },
+      {
+        "section": "",
+        "row": "Bahrain",
+        "column": "Estimated shut-ins Nov-26",
+        "value": "40",
+        "unit": "thousand barrels per day"
+      },
+      {
+        "section": "",
+        "row": "Saudi Arabia",
+        "column": "Production Feb-26",
+        "value": "10,500",
+        "unit": "thousand barrels per day"
+      },
+      {
+        "section": "",
+        "row": "Saudi Arabia",
+        "column": "Estimated shut-ins Nov-26",
+        "value": "1,300",
+        "unit": "thousand barrels per day"
+      },
+      {
+        "section": "",
+        "row": "Total",
+        "column": "Production Feb-26",
+        "value": "25,200",
+        "unit": "thousand barrels per day"
+      },
+      {
+        "section": "",
+        "row": "Total",
+        "column": "Forecast shut-ins Dec-26",
+        "value": "2,890",
+        "unit": "thousand barrels per day"
+      },
+      {
+        "section": "",
+        "row": "Total",
+        "column": "Forecast shut-ins 1H27",
+        "value": "1,837",
+        "unit": "thousand barrels per day"
+      },
+      {
+        "section": "",
+        "row": "Total",
+        "column": "Forecast shut-ins 2H27",
+        "value": "1,200",
+        "unit": "thousand barrels per day"
+      }
+    ]
+  },
+  {
+    "id": "dec-2-prices",
+    "edition": "2026-12",
+    "page": 33,
+    "title": "Table 2. Energy Prices",
+    "columns": [
+      "2025 Q1",
+      "2025 Q2",
+      "2025 Q3",
+      "2025 Q4",
+      "2026 Q1",
+      "2026 Q2",
+      "2026 Q3",
+      "2026 Q4",
+      "2027 Q1",
+      "2027 Q2",
+      "2027 Q3",
+      "2027 Q4",
+      "2025",
+      "2026",
+      "2027"
+    ],
+    "cells": [
+      {
+        "section": "Crude Oil",
+        "row": "West Texas Intermediate Spot Average",
+        "column": "2025 Q1",
+        "value": "71.85",
+        "unit": "dollars per barrel"
+      },
+      {
+        "section": "Crude Oil",
+        "row": "West Texas Intermediate Spot Average",
+        "column": "2027",
+        "value": "78.85",
+        "unit": "dollars per barrel"
+      },
+      {
+        "section": "Crude Oil",
+        "row": "Brent Spot Average",
+        "column": "2026 Q2",
+        "value": "102.93",
+        "unit": "dollars per barrel"
+      },
+      {
+        "section": "Crude Oil",
+        "row": "Brent Spot Average",
+        "column": "2026",
+        "value": "96.44",
+        "unit": "dollars per barrel"
+      },
+      {
+        "section": "Crude Oil",
+        "row": "Brent Spot Average",
+        "column": "2027",
+        "value": "85.00",
+        "unit": "dollars per barrel"
+      },
+      {
+        "section": "Crude Oil",
+        "row": "U.S. Refiner Average Acquisition Cost",
+        "column": "2027 Q4",
+        "value": "71.47",
+        "unit": "dollars per barrel"
+      },
+      {
+        "section": "U.S. Liquid Fuels > Wholesale Petroleum Product Prices",
+        "row": "Gasoline",
+        "column": "2025 Q1",
+        "value": "2.20",
+        "unit": "dollars per gallon"
+      },
+      {
+        "section": "U.S. Liquid Fuels > Wholesale Petroleum Product Prices",
+        "row": "Gasoline",
+        "column": "2026 Q3",
+        "value": "3.49",
+        "unit": "dollars per gallon"
+      },
+      {
+        "section": "U.S. Liquid Fuels > Wholesale Petroleum Product Prices",
+        "row": "No. 6 Residual Fuel Oil (a)",
+        "column": "2026 Q4",
+        "value": "2.45",
+        "unit": "dollars per gallon"
+      },
+      {
+        "section": "U.S. Liquid Fuels > Retail Prices Including Taxes",
+        "row": "Gasoline Regular Grade (b)",
+        "column": "2026 Q2",
+        "value": "4.21",
+        "unit": "dollars per gallon"
+      },
+      {
+        "section": "U.S. Liquid Fuels > Retail Prices Including Taxes",
+        "row": "Gasoline Regular Grade (b)",
+        "column": "2027",
+        "value": "3.52",
+        "unit": "dollars per gallon"
+      },
+      {
+        "section": "U.S. Liquid Fuels > Retail Prices Including Taxes",
+        "row": "Propane Residential",
+        "column": "2025 Q2",
+        "value": "-",
+        "unit": "dollars per gallon"
+      },
+      {
+        "section": "U.S. Liquid Fuels > Retail Prices Including Taxes",
+        "row": "Propane Residential",
+        "column": "2025 Q4",
+        "value": "2.48",
+        "unit": "dollars per gallon"
+      },
+      {
+        "section": "U.S. Liquid Fuels > Retail Prices Including Taxes",
+        "row": "Propane Residential",
+        "column": "2026",
+        "value": "-",
+        "unit": "dollars per gallon"
+      },
+      {
+        "section": "Natural Gas",
+        "row": "Henry Hub Spot (dollars per thousand cubic feet)",
+        "column": "2026",
+        "value": "3.55",
+        "unit": "dollars per thousand cubic feet"
+      },
+      {
+        "section": "Natural Gas",
+        "row": "Henry Hub Spot (dollars per million Btu)",
+        "column": "2026",
+        "value": "3.42",
+        "unit": "dollars per million Btu"
+      },
+      {
+        "section": "Natural Gas > U.S. Retail Prices",
+        "row": "Residential Sector",
+        "column": "2026 Q3",
+        "value": "26.51",
+        "unit": "dollars per thousand cubic feet"
+      },
+      {
+        "section": "U.S. Electricity > Power Generation Fuel Costs",
+        "row": "Natural Gas",
+        "column": "2026 Q1",
+        "value": "6.56",
+        "unit": "dollars per million Btu"
+      },
+      {
+        "section": "U.S. Electricity > Prices to Ultimate Customers",
+        "row": "Residential Sector",
+        "column": "2025 Q1",
+        "value": "16.39",
+        "unit": "cents per kilowatthour"
+      },
+      {
+        "section": "U.S. Electricity > Prices to Ultimate Customers",
+        "row": "Residential Sector",
+        "column": "2027",
+        "value": "18.66",
+        "unit": "cents per kilowatthour"
+      }
+    ]
+  },
+  {
+    "id": "dec-4a-petroleum",
+    "edition": "2026-12",
+    "page": 39,
+    "title": "Table 4a. U.S. Petroleum and Other Liquids Supply, Consumption, and Inventories",
+    "columns": [
+      "2025 Q1",
+      "2025 Q2",
+      "2025 Q3",
+      "2025 Q4",
+      "2026 Q1",
+      "2026 Q2",
+      "2026 Q3",
+      "2026 Q4",
+      "2027 Q1",
+      "2027 Q2",
+      "2027 Q3",
+      "2027 Q4",
+      "2025",
+      "2026",
+      "2027"
+    ],
+    "cells": [
+      {
+        "section": "Supply",
+        "row": "U.S. total crude oil production (a)",
+        "column": "2025 Q1",
+        "value": "13.32",
+        "unit": "million barrels per day"
+      },
+      {
+        "section": "Supply",
+        "row": "U.S. total crude oil production (a)",
+        "column": "2027",
+        "value": "14.30",
+        "unit": "million barrels per day"
+      },
+      {
+        "section": "Supply",
+        "row": "Alaska",
+        "column": "2026 Q4",
+        "value": "0.49",
+        "unit": "million barrels per day"
+      },
+      {
+        "section": "Supply",
+        "row": "Lower 48 States (excl GOA) (c)",
+        "column": "2027 Q3",
+        "value": "11.93",
+        "unit": "million barrels per day"
+      },
+      {
+        "section": "Supply",
+        "row": "Haynesville region",
+        "column": "2025",
+        "value": "0.03",
+        "unit": "million barrels per day"
+      },
+      {
+        "section": "Supply",
+        "row": "SPR net withdrawals (e)",
+        "column": "2025 Q1",
+        "value": "-0.03",
+        "unit": "million barrels per day"
+      },
+      {
+        "section": "Supply",
+        "row": "SPR net withdrawals (e)",
+        "column": "2026 Q2",
+        "value": "1.02",
+        "unit": "million barrels per day"
+      },
+      {
+        "section": "Supply",
+        "row": "SPR net withdrawals (e)",
+        "column": "2027 Q2",
+        "value": "0.00",
+        "unit": "million barrels per day"
+      },
+      {
+        "section": "Supply",
+        "row": "SPR net withdrawals (e)",
+        "column": "2027",
+        "value": "-0.25",
+        "unit": "million barrels per day"
+      },
+      {
+        "section": "Supply",
+        "row": "Petroleum product net imports (d)",
+        "column": "2026 Q3",
+        "value": "-6.47",
+        "unit": "million barrels per day"
+      },
+      {
+        "section": "Supply > Petroleum product net imports (d)",
+        "row": "Residual fuel oil",
+        "column": "2026 Q3",
+        "value": "-0.01",
+        "unit": "million barrels per day"
+      },
+      {
+        "section": "Consumption",
+        "row": "Residual fuel oil",
+        "column": "2025 Q4",
+        "value": "0.35",
+        "unit": "million barrels per day"
+      },
+      {
+        "section": "Consumption",
+        "row": "Motor gasoline",
+        "column": "2026",
+        "value": "8.77",
+        "unit": "million barrels per day"
+      },
+      {
+        "section": "",
+        "row": "Total petroleum and other liquid fuels net imports (d)",
+        "column": "2025 Q1",
+        "value": "-2.76",
+        "unit": "million barrels per day"
+      },
+      {
+        "section": "",
+        "row": "Total petroleum and other liquid fuels net imports (d)",
+        "column": "2026 Q2",
+        "value": "-5.51",
+        "unit": "million barrels per day"
+      },
+      {
+        "section": "End-of-period inventories",
+        "row": "Total commercial inventory",
+        "column": "2025 Q1",
+        "value": "1206.6",
+        "unit": "million barrels"
+      },
+      {
+        "section": "End-of-period inventories",
+        "row": "Crude oil (excluding SPR)",
+        "column": "2026 Q1",
+        "value": "453.4",
+        "unit": "million barrels"
+      },
+      {
+        "section": "End-of-period inventories",
+        "row": "Residual fuel oil",
+        "column": "2027 Q4",
+        "value": "21.3",
+        "unit": "million barrels"
+      },
+      {
+        "section": "End-of-period inventories",
+        "row": "Crude oil in SPR (e)",
+        "column": "2025 Q1",
+        "value": "396.7",
+        "unit": "million barrels"
+      },
+      {
+        "section": "End-of-period inventories",
+        "row": "Crude oil in SPR (e)",
+        "column": "2027",
+        "value": "344.6",
+        "unit": "million barrels"
+      }
+    ]
+  },
+  {
+    "id": "dec-10a-drilling",
+    "edition": "2026-12",
+    "page": 56,
+    "title": "Table 10a. Drilling Productivity Metrics",
+    "columns": [
+      "2025 Q1",
+      "2025 Q2",
+      "2025 Q3",
+      "2025 Q4",
+      "2026 Q1",
+      "2026 Q2",
+      "2026 Q3",
+      "2026 Q4",
+      "2027 Q1",
+      "2027 Q2",
+      "2027 Q3",
+      "2027 Q4",
+      "2025",
+      "2026",
+      "2027"
+    ],
+    "cells": [
+      {
+        "section": "Active rigs",
+        "row": "Appalachia region",
+        "column": "2025 Q1",
+        "value": "35",
+        "unit": "none"
+      },
+      {
+        "section": "Active rigs",
+        "row": "Appalachia region",
+        "column": "2026 Q4",
+        "value": "-",
+        "unit": "none"
+      },
+      {
+        "section": "Active rigs",
+        "row": "Appalachia region",
+        "column": "2025",
+        "value": "36",
+        "unit": "none"
+      },
+      {
+        "section": "Active rigs",
+        "row": "Permian region",
+        "column": "2026 Q3",
+        "value": "264",
+        "unit": "none"
+      },
+      {
+        "section": "New wells drilled",
+        "row": "Permian region",
+        "column": "2025 Q1",
+        "value": "1,445",
+        "unit": "none"
+      },
+      {
+        "section": "New wells drilled",
+        "row": "Permian region",
+        "column": "2025",
+        "value": "5,506",
+        "unit": "none"
+      },
+      {
+        "section": "New wells drilled per rig",
+        "row": "Eagle Ford region",
+        "column": "2026 Q1",
+        "value": "6.4",
+        "unit": "none"
+      },
+      {
+        "section": "New wells drilled per rig",
+        "row": "Rest of Lower 48 States, excluding GOA",
+        "column": "2025",
+        "value": "22.0",
+        "unit": "none"
+      },
+      {
+        "section": "New wells completed",
+        "row": "Haynesville region",
+        "column": "2026 Q2",
+        "value": "189",
+        "unit": "none"
+      },
+      {
+        "section": "Cumulative drilled but uncompleted wells",
+        "row": "Bakken region",
+        "column": "2027 Q1",
+        "value": "-",
+        "unit": "none"
+      },
+      {
+        "section": "Cumulative drilled but uncompleted wells",
+        "row": "Rest of Lower 48 States, excluding GOA",
+        "column": "2026 Q1",
+        "value": "2,285",
+        "unit": "none"
+      },
+      {
+        "section": "Crude oil production from newly completed wells, one-year trend",
+        "row": "Haynesville region",
+        "column": "2025 Q1",
+        "value": "0",
+        "unit": "thousand barrels per day"
+      },
+      {
+        "section": "Crude oil production from newly completed wells, one-year trend",
+        "row": "Permian region",
+        "column": "2026 Q3",
+        "value": "484",
+        "unit": "thousand barrels per day"
+      },
+      {
+        "section": "Crude oil production from newly completed wells per rig, one-year trend",
+        "row": "Bakken region",
+        "column": "2026 Q2",
+        "value": "2.2",
+        "unit": "thousand barrels per day"
+      },
+      {
+        "section": "Existing crude oil production change, one-year trend",
+        "row": "Haynesville region",
+        "column": "2026 Q3",
+        "value": "-0.6",
+        "unit": "thousand barrels per day"
+      },
+      {
+        "section": "Existing crude oil production change, one-year trend",
+        "row": "Permian region",
+        "column": "2025 Q1",
+        "value": "-436.1",
+        "unit": "thousand barrels per day"
+      },
+      {
+        "section": "Natural gas production from newly completed wells, one-year trend",
+        "row": "Appalachia region",
+        "column": "2025 Q1",
+        "value": "1,114.4",
+        "unit": "million cubic feet per day"
+      },
+      {
+        "section": "Natural gas production from newly completed wells per rig, one-year trend",
+        "row": "Haynesville region",
+        "column": "2025 Q2",
+        "value": "23.7",
+        "unit": "million cubic feet per day"
+      },
+      {
+        "section": "Existing natural gas production change, one-year trend",
+        "row": "Appalachia region",
+        "column": "2026 Q2",
+        "value": "-1,216.0",
+        "unit": "million cubic feet per day"
+      },
+      {
+        "section": "Existing natural gas production change, one-year trend",
+        "row": "Appalachia region",
+        "column": "2025",
+        "value": "-1,106.8",
+        "unit": "million cubic feet per day"
+      },
+      {
+        "section": "Existing natural gas production change, one-year trend",
+        "row": "Rest of Lower 48 States, excluding GOA",
+        "column": "2025 Q1",
+        "value": "-378.0",
+        "unit": "million cubic feet per day"
+      },
+      {
+        "section": "Existing natural gas production change, one-year trend",
+        "row": "Rest of Lower 48 States, excluding GOA",
+        "column": "2027",
+        "value": "-",
+        "unit": "million cubic feet per day"
+      }
+    ]
+  },
+  {
+    "id": "dec-a2-futures",
+    "edition": "2026-12",
+    "page": 59,
+    "title": "Table a2. Crude Oil and Petroleum Product Price Data",
+    "columns": [
+      "Oct 2026",
+      "Nov 2026"
+    ],
+    "cells": [
+      {
+        "section": "",
+        "row": "Brent Front Month Futures Price ($ per barrel)",
+        "column": "Oct 2026",
+        "value": "108.34",
+        "unit": "$ per barrel"
+      },
+      {
+        "section": "",
+        "row": "Brent Front Month Futures Price ($ per barrel)",
+        "column": "Nov 2026",
+        "value": "94.91",
+        "unit": "$ per barrel"
+      },
+      {
+        "section": "",
+        "row": "WTI Front Month Futures Price ($ per barrel)",
+        "column": "Oct 2026",
+        "value": "96.94",
+        "unit": "$ per barrel"
+      },
+      {
+        "section": "",
+        "row": "WTI Front Month Futures Price ($ per barrel)",
+        "column": "Nov 2026",
+        "value": "86.62",
+        "unit": "$ per barrel"
+      },
+      {
+        "section": "",
+        "row": "Dubai Front Month Futures Price ($ per barrel)",
+        "column": "Oct 2026",
+        "value": "111.29",
+        "unit": "$ per barrel"
+      },
+      {
+        "section": "",
+        "row": "Dubai Front Month Futures Price ($ per barrel)",
+        "column": "Nov 2026",
+        "value": "90.53",
+        "unit": "$ per barrel"
+      },
+      {
+        "section": "",
+        "row": "Brent 1st - 13th Month Futures Spread ($ per barrel)",
+        "column": "Oct 2026",
+        "value": "22.89",
+        "unit": "$ per barrel"
+      },
+      {
+        "section": "",
+        "row": "Brent 1st - 13th Month Futures Spread ($ per barrel)",
+        "column": "Nov 2026",
+        "value": "17.05",
+        "unit": "$ per barrel"
+      },
+      {
+        "section": "",
+        "row": "WTI 1st - 13th Month Futures Spread ($ per barrel)",
+        "column": "Oct 2026",
+        "value": "17.10",
+        "unit": "$ per barrel"
+      },
+      {
+        "section": "",
+        "row": "WTI 1st - 13th Month Futures Spread ($ per barrel)",
+        "column": "Nov 2026",
+        "value": "13.01",
+        "unit": "$ per barrel"
+      },
+      {
+        "section": "",
+        "row": "RBOB Front Month Futures Price ($ per gallon)",
+        "column": "Oct 2026",
+        "value": "3.23",
+        "unit": "$ per gallon"
+      },
+      {
+        "section": "",
+        "row": "RBOB Front Month Futures Price ($ per gallon)",
+        "column": "Nov 2026",
+        "value": "2.60",
+        "unit": "$ per gallon"
+      },
+      {
+        "section": "",
+        "row": "Heating Oil Front Month Futures Price ($ per gallon)",
+        "column": "Oct 2026",
+        "value": "4.79",
+        "unit": "$ per gallon"
+      },
+      {
+        "section": "",
+        "row": "Heating Oil Front Month Futures Price ($ per gallon)",
+        "column": "Nov 2026",
+        "value": "4.07",
+        "unit": "$ per gallon"
+      },
+      {
+        "section": "",
+        "row": "RBOB - Brent Futures Crack Spread ($ per gallon)",
+        "column": "Oct 2026",
+        "value": "0.65",
+        "unit": "$ per gallon"
+      },
+      {
+        "section": "",
+        "row": "RBOB - Brent Futures Crack Spread ($ per gallon)",
+        "column": "Nov 2026",
+        "value": "0.34",
+        "unit": "$ per gallon"
+      },
+      {
+        "section": "",
+        "row": "Heating Oil - Brent Futures Crack Spread ($ per gallon)",
+        "column": "Oct 2026",
+        "value": "2.21",
+        "unit": "$ per gallon"
+      },
+      {
+        "section": "",
+        "row": "Heating Oil - Brent Futures Crack Spread ($ per gallon)",
+        "column": "Nov 2026",
+        "value": "1.81",
+        "unit": "$ per gallon"
+      }
+    ]
+  },
+  {
+    "id": "nov-notable",
+    "edition": "2026-11",
+    "page": 5,
+    "title": "Notable forecast changes",
+    "columns": [
+      "2026",
+      "2027"
+    ],
+    "cells": [
+      {
+        "section": "",
+        "row": "OPEC total liquid fuels production (million barrels per day)",
+        "column": "2026",
+        "value": "24.5",
+        "unit": "million barrels per day"
+      },
+      {
+        "section": "",
+        "row": "OPEC total liquid fuels production (million barrels per day)",
+        "column": "2027",
+        "value": "28.4",
+        "unit": "million barrels per day"
+      },
+      {
+        "section": "OPEC total liquid fuels production",
+        "row": "Previous forecast",
+        "column": "2026",
+        "value": "23.9",
+        "unit": "million barrels per day"
+      },
+      {
+        "section": "OPEC total liquid fuels production",
+        "row": "Previous forecast",
+        "column": "2027",
+        "value": "29.2",
+        "unit": "million barrels per day"
+      },
+      {
+        "section": "OPEC total liquid fuels production",
+        "row": "Percentage change",
+        "column": "2026",
+        "value": "2.4%",
+        "unit": "%"
+      },
+      {
+        "section": "OPEC total liquid fuels production",
+        "row": "Percentage change",
+        "column": "2027",
+        "value": "-2.8%",
+        "unit": "%"
+      },
+      {
+        "section": "",
+        "row": "Retail diesel price (dollars per gallon)",
+        "column": "2026",
+        "value": "$5.25",
+        "unit": "dollars per gallon"
+      },
+      {
+        "section": "",
+        "row": "Retail diesel price (dollars per gallon)",
+        "column": "2027",
+        "value": "$5.03",
+        "unit": "dollars per gallon"
+      },
+      {
+        "section": "Retail diesel price",
+        "row": "Previous forecast",
+        "column": "2026",
+        "value": "$5.19",
+        "unit": "dollars per gallon"
+      },
+      {
+        "section": "Retail diesel price",
+        "row": "Previous forecast",
+        "column": "2027",
+        "value": "$4.49",
+        "unit": "dollars per gallon"
+      },
+      {
+        "section": "Retail diesel price",
+        "row": "Percentage change",
+        "column": "2027",
+        "value": "12.0%",
+        "unit": "%"
+      },
+      {
+        "section": "",
+        "row": "Retail gasoline price (dollars per gallon)",
+        "column": "2026",
+        "value": "$3.89",
+        "unit": "dollars per gallon"
+      },
+      {
+        "section": "",
+        "row": "Retail gasoline price (dollars per gallon)",
+        "column": "2027",
+        "value": "$3.73",
+        "unit": "dollars per gallon"
+      },
+      {
+        "section": "Retail gasoline price",
+        "row": "Previous forecast",
+        "column": "2027",
+        "value": "$3.56",
+        "unit": "dollars per gallon"
+      },
+      {
+        "section": "Retail gasoline price",
+        "row": "Percentage change",
+        "column": "2026",
+        "value": "-0.6%",
+        "unit": "%"
+      },
+      {
+        "section": "",
+        "row": "Henry Hub spot price (dollars per million British thermal units)",
+        "column": "2026",
+        "value": "$3.37",
+        "unit": "dollars per million British thermal units"
+      },
+      {
+        "section": "",
+        "row": "Henry Hub spot price (dollars per million British thermal units)",
+        "column": "2027",
+        "value": "$2.88",
+        "unit": "dollars per million British thermal units"
+      },
+      {
+        "section": "Henry Hub spot price",
+        "row": "Previous forecast",
+        "column": "2026",
+        "value": "$3.48",
+        "unit": "dollars per million British thermal units"
+      },
+      {
+        "section": "Henry Hub spot price",
+        "row": "Percentage change",
+        "column": "2026",
+        "value": "-3.3%",
+        "unit": "%"
+      },
+      {
+        "section": "Henry Hub spot price",
+        "row": "Percentage change",
+        "column": "2027",
+        "value": "-8.8%",
+        "unit": "%"
+      }
+    ]
+  },
+  {
+    "id": "nov-1-summary",
+    "edition": "2026-11",
+    "page": 33,
+    "title": "Table 1. U.S. Energy Markets Summary",
+    "columns": [
+      "2025 Q1",
+      "2025 Q2",
+      "2025 Q3",
+      "2025 Q4",
+      "2026 Q1",
+      "2026 Q2",
+      "2026 Q3",
+      "2026 Q4",
+      "2027 Q1",
+      "2027 Q2",
+      "2027 Q3",
+      "2027 Q4",
+      "2025",
+      "2026",
+      "2027"
+    ],
+    "cells": [
+      {
+        "section": "Energy Production",
+        "row": "Crude Oil Production (a)",
+        "column": "2025 Q1",
+        "value": "13.32",
+        "unit": "million barrels per day"
+      },
+      {
+        "section": "Energy Production",
+        "row": "Crude Oil Production (a)",
+        "column": "2027",
+        "value": "14.30",
+        "unit": "million barrels per day"
+      },
+      {
+        "section": "Energy Production",
+        "row": "Dry Natural Gas Production",
+        "column": "2026 Q4",
+        "value": "115.5",
+        "unit": "billion cubic feet per day"
+      },
+      {
+        "section": "Energy Production",
+        "row": "Coal Production",
+        "column": "2027",
+        "value": "495",
+        "unit": "million short tons"
+      },
+      {
+        "section": "Energy Consumption",
+        "row": "Liquid Fuels",
+        "column": "2026",
+        "value": "20.60",
+        "unit": "million barrels per day"
+      },
+      {
+        "section": "Energy Consumption",
+        "row": "Natural Gas",
+        "column": "2025 Q2",
+        "value": "78.1",
+        "unit": "billion cubic feet per day"
+      },
+      {
+        "section": "Energy Consumption",
+        "row": "Coal (b)",
+        "column": "2027 Q4",
+        "value": "94",
+        "unit": "million short tons"
+      },
+      {
+        "section": "Energy Consumption",
+        "row": "Electricity",
+        "column": "2026 Q3",
+        "value": "13.46",
+        "unit": "billion kilowatt hours per day"
+      },
+      {
+        "section": "Energy Consumption",
+        "row": "Renewables (c)",
+        "column": "2027",
+        "value": "10.00",
+        "unit": "quadrillion Btu"
+      },
+      {
+        "section": "Energy Consumption",
+        "row": "Total Energy Consumption (d)",
+        "column": "2025 Q1",
+        "value": "25.45",
+        "unit": "quadrillion Btu"
+      },
+      {
+        "section": "Energy Prices",
+        "row": "Crude Oil West Texas Intermediate Spot",
+        "column": "2026 Q4",
+        "value": "97.32",
+        "unit": "dollars per barrel"
+      },
+      {
+        "section": "Energy Prices",
+        "row": "Crude Oil West Texas Intermediate Spot",
+        "column": "2026",
+        "value": "88.29",
+        "unit": "dollars per barrel"
+      },
+      {
+        "section": "Energy Prices",
+        "row": "Natural Gas Henry Hub Spot",
+        "column": "2026 Q4",
+        "value": "2.84",
+        "unit": "dollars per million Btu"
+      },
+      {
+        "section": "Macroeconomic",
+        "row": "Real Gross Domestic Product",
+        "column": "2025 Q1",
+        "value": "23,650",
+        "unit": "billion chained 2017 dollars - SAAR"
+      },
+      {
+        "section": "Macroeconomic > Real Gross Domestic Product",
+        "row": "Percent change from prior year",
+        "column": "2026",
+        "value": "2.4",
+        "unit": "percent"
+      },
+      {
+        "section": "Macroeconomic",
+        "row": "Real Disposable Personal Income",
+        "column": "2027 Q4",
+        "value": "19,124",
+        "unit": "billion chained 2017 dollars - SAAR"
+      },
+      {
+        "section": "Macroeconomic > Real Disposable Personal Income",
+        "row": "Percent change from prior year",
+        "column": "2026 Q2",
+        "value": "1.0",
+        "unit": "percent"
+      },
+      {
+        "section": "Macroeconomic",
+        "row": "Manufacturing Production Index",
+        "column": "2027",
+        "value": "101.5",
+        "unit": "Index, 2017=100"
+      },
+      {
+        "section": "Weather",
+        "row": "U.S. Heating Degree-Days",
+        "column": "2025 Q3",
+        "value": "55",
+        "unit": "none"
+      },
+      {
+        "section": "Weather",
+        "row": "U.S. Cooling Degree-Days",
+        "column": "2027",
+        "value": "1,598",
+        "unit": "none"
+      }
+    ]
+  },
+  {
+    "id": "nov-3a-world",
+    "edition": "2026-11",
+    "page": 35,
+    "title": "Table 3a. World Petroleum and Other Liquid Fuels Production, Consumption, and Inventories",
+    "columns": [
+      "2025 Q1",
+      "2025 Q2",
+      "2025 Q3",
+      "2025 Q4",
+      "2026 Q1",
+      "2026 Q2",
+      "2026 Q3",
+      "2026 Q4",
+      "2027 Q1",
+      "2027 Q2",
+      "2027 Q3",
+      "2027 Q4",
+      "2025",
+      "2026",
+      "2027"
+    ],
+    "cells": [
+      {
+        "section": "Production",
+        "row": "World total",
+        "column": "2025 Q1",
+        "value": "103.58",
+        "unit": "million barrels per day"
+      },
+      {
+        "section": "Production",
+        "row": "World total",
+        "column": "2027",
+        "value": "108.40",
+        "unit": "million barrels per day"
+      },
+      {
+        "section": "Production",
+        "row": "Other liquids",
+        "column": "2026",
+        "value": "25.59",
+        "unit": "million barrels per day"
+      },
+      {
+        "section": "Production",
+        "row": "OPEC total (b)",
+        "column": "2026 Q3",
+        "value": "23.89",
+        "unit": "million barrels per day"
+      },
+      {
+        "section": "Production > OPEC total (b)",
+        "row": "Crude oil",
+        "column": "2026 Q2",
+        "value": "17.30",
+        "unit": "million barrels per day"
+      },
+      {
+        "section": "Production > Non-OPEC total",
+        "row": "Crude oil",
+        "column": "2027 Q4",
+        "value": "57.60",
+        "unit": "million barrels per day"
+      },
+      {
+        "section": "Consumption",
+        "row": "World total",
+        "column": "2026 Q2",
+        "value": "99.99",
+        "unit": "million barrels per day"
+      },
+      {
+        "section": "Consumption",
+        "row": "World total",
+        "column": "2026",
+        "value": "102.38",
+        "unit": "million barrels per day"
+      },
+      {
+        "section": "Consumption > OECD total (d)",
+        "row": "Europe",
+        "column": "2026 Q1",
+        "value": "13.00",
+        "unit": "million barrels per day"
+      },
+      {
+        "section": "Consumption > OECD total (d)",
+        "row": "U.S. Territories",
+        "column": "2025 Q3",
+        "value": "0.15",
+        "unit": "million barrels per day"
+      },
+      {
+        "section": "Consumption > Non-OECD total",
+        "row": "China",
+        "column": "2026 Q3",
+        "value": "15.66",
+        "unit": "million barrels per day"
+      },
+      {
+        "section": "Consumption > Non-OECD total",
+        "row": "Europe",
+        "column": "2026 Q1",
+        "value": "0.76",
+        "unit": "million barrels per day"
+      },
+      {
+        "section": "Consumption > Non-OECD total",
+        "row": "Other non-OECD",
+        "column": "2027 Q2",
+        "value": "20.81",
+        "unit": "million barrels per day"
+      },
+      {
+        "section": "Total crude oil and other liquids inventory net withdrawals",
+        "row": "World total",
+        "column": "2025 Q1",
+        "value": "-0.91",
+        "unit": "million barrels per day"
+      },
+      {
+        "section": "Total crude oil and other liquids inventory net withdrawals",
+        "row": "World total",
+        "column": "2026 Q2",
+        "value": "3.75",
+        "unit": "million barrels per day"
+      },
+      {
+        "section": "Total crude oil and other liquids inventory net withdrawals",
+        "row": "World total",
+        "column": "2027",
+        "value": "-4.05",
+        "unit": "million barrels per day"
+      },
+      {
+        "section": "Total crude oil and other liquids inventory net withdrawals",
+        "row": "United States",
+        "column": "2026 Q4",
+        "value": "0.68",
+        "unit": "million barrels per day"
+      },
+      {
+        "section": "Total crude oil and other liquids inventory net withdrawals",
+        "row": "Other OECD",
+        "column": "2027 Q4",
+        "value": "-1.01",
+        "unit": "million barrels per day"
+      },
+      {
+        "section": "End-of-period commercial crude oil and other liquids inventories",
+        "row": "OECD total",
+        "column": "2027 Q4",
+        "value": "3,095",
+        "unit": "million barrels"
+      },
+      {
+        "section": "End-of-period commercial crude oil and other liquids inventories",
+        "row": "Other OECD",
+        "column": "2027",
+        "value": "1,796",
+        "unit": "million barrels"
+      }
+    ]
+  },
+  {
+    "id": "nov-7a-electricity",
+    "edition": "2026-11",
+    "page": 47,
+    "title": "Table 7a. U.S. Electricity Industry Overview",
+    "columns": [
+      "2025 Q1",
+      "2025 Q2",
+      "2025 Q3",
+      "2025 Q4",
+      "2026 Q1",
+      "2026 Q2",
+      "2026 Q3",
+      "2026 Q4",
+      "2027 Q1",
+      "2027 Q2",
+      "2027 Q3",
+      "2027 Q4",
+      "2025",
+      "2026",
+      "2027"
+    ],
+    "cells": [
+      {
+        "section": "Electricity supply",
+        "row": "Total utility-scale power supply",
+        "column": "2025 Q1",
+        "value": "1,080",
+        "unit": "billion kilowatthours"
+      },
+      {
+        "section": "Electricity supply",
+        "row": "Total utility-scale power supply",
+        "column": "2027",
+        "value": "4,607",
+        "unit": "billion kilowatthours"
+      },
+      {
+        "section": "Electricity supply",
+        "row": "Net imports",
+        "column": "2025 Q4",
+        "value": "-2",
+        "unit": "billion kilowatthours"
+      },
+      {
+        "section": "Electricity supply",
+        "row": "Net imports",
+        "column": "2026 Q1",
+        "value": "-1",
+        "unit": "billion kilowatthours"
+      },
+      {
+        "section": "Electricity supply > Small-scale solar generation (c)",
+        "row": "Residential sector",
+        "column": "2026 Q2",
+        "value": "21",
+        "unit": "billion kilowatthours"
+      },
+      {
+        "section": "Electricity supply",
+        "row": "Losses and Unaccounted for (b)",
+        "column": "2026",
+        "value": "242",
+        "unit": "billion kilowatthours"
+      },
+      {
+        "section": "Electricity consumption > Sales to ultimate customers",
+        "row": "Residential sector",
+        "column": "2026 Q3",
+        "value": "481",
+        "unit": "billion kilowatthours"
+      },
+      {
+        "section": "Electricity consumption",
+        "row": "Direct use (d)",
+        "column": "2027 Q1",
+        "value": "34",
+        "unit": "billion kilowatthours"
+      },
+      {
+        "section": "Electricity consumption",
+        "row": "Average residential electricity usage per customer (kWh)",
+        "column": "2026 Q3",
+        "value": "3,294",
+        "unit": "kWh"
+      },
+      {
+        "section": "Electricity consumption",
+        "row": "Average residential electricity usage per customer (kWh)",
+        "column": "2025",
+        "value": "10,491",
+        "unit": "kWh"
+      },
+      {
+        "section": "End-of-period fuel inventories held by electric power sector",
+        "row": "Coal (million short tons)",
+        "column": "2026 Q3",
+        "value": "97.3",
+        "unit": "million short tons"
+      },
+      {
+        "section": "Prices > Power generation fuel costs",
+        "row": "Coal",
+        "column": "2027 Q4",
+        "value": "2.44",
+        "unit": "dollars per million Btu"
+      },
+      {
+        "section": "Prices > Power generation fuel costs",
+        "row": "Natural gas",
+        "column": "2026 Q1",
+        "value": "6.56",
+        "unit": "dollars per million Btu"
+      },
+      {
+        "section": "Prices > Prices to ultimate customers",
+        "row": "Residential sector",
+        "column": "2026",
+        "value": "18.17",
+        "unit": "cents per kilowatthour"
+      },
+      {
+        "section": "Prices > Prices to ultimate customers",
+        "row": "Industrial sector",
+        "column": "2025 Q1",
+        "value": "8.17",
+        "unit": "cents per kilowatthour"
+      },
+      {
+        "section": "Prices > Wholesale electricity prices",
+        "row": "CAISO SP15 zone",
+        "column": "2026 Q2",
+        "value": "5.61",
+        "unit": "dollars per megawatthour"
+      },
+      {
+        "section": "Prices > Wholesale electricity prices",
+        "row": "ISO-NE Internal hub",
+        "column": "2026 Q1",
+        "value": "122.34",
+        "unit": "dollars per megawatthour"
+      },
+      {
+        "section": "Prices > Wholesale electricity prices",
+        "row": "NYISO Hudson Valley zone",
+        "column": "2027 Q1",
+        "value": "82.50",
+        "unit": "dollars per megawatthour"
+      },
+      {
+        "section": "Prices > Wholesale electricity prices",
+        "row": "Southwest index, Palo Verde",
+        "column": "2025 Q1",
+        "value": "27.88",
+        "unit": "dollars per megawatthour"
+      },
+      {
+        "section": "Prices > Wholesale electricity prices",
+        "row": "Southwest index, Palo Verde",
+        "column": "2027",
+        "value": "28.98",
+        "unit": "dollars per megawatthour"
+      }
+    ]
+  },
+  {
+    "id": "nov-7e-capacity",
+    "edition": "2026-11",
+    "page": 52,
+    "title": "Table 7e. U.S. Electricity Generating Capacity",
+    "columns": [
+      "2025 Q1",
+      "2025 Q2",
+      "2025 Q3",
+      "2025 Q4",
+      "2026 Q1",
+      "2026 Q2",
+      "2026 Q3",
+      "2026 Q4",
+      "2027 Q1",
+      "2027 Q2",
+      "2027 Q3",
+      "2027 Q4",
+      "2025",
+      "2026",
+      "2027"
+    ],
+    "cells": [
+      {
+        "section": "Electric power sector > Fossil fuel energy sources",
+        "row": "Natural gas",
+        "column": "2025 Q1",
+        "value": "490.7",
+        "unit": "gigawatts at end of period"
+      },
+      {
+        "section": "Electric power sector > Fossil fuel energy sources",
+        "row": "Natural gas",
+        "column": "2027",
+        "value": "508.7",
+        "unit": "gigawatts at end of period"
+      },
+      {
+        "section": "Electric power sector > Fossil fuel energy sources",
+        "row": "Coal",
+        "column": "2027 Q4",
+        "value": "154.1",
+        "unit": "gigawatts at end of period"
+      },
+      {
+        "section": "Electric power sector > Renewable energy sources",
+        "row": "Wind",
+        "column": "2026",
+        "value": "169.3",
+        "unit": "gigawatts at end of period"
+      },
+      {
+        "section": "Electric power sector > Renewable energy sources",
+        "row": "Solar photovoltaic",
+        "column": "2027 Q4",
+        "value": "221.9",
+        "unit": "gigawatts at end of period"
+      },
+      {
+        "section": "Electric power sector > Renewable energy sources",
+        "row": "Geothermal",
+        "column": "2027 Q1",
+        "value": "2.8",
+        "unit": "gigawatts at end of period"
+      },
+      {
+        "section": "Electric power sector > Renewable energy sources",
+        "row": "Conventional hydroelectric",
+        "column": "2026 Q3",
+        "value": "79.8",
+        "unit": "gigawatts at end of period"
+      },
+      {
+        "section": "Electric power sector",
+        "row": "Pumped storage hydroelectric",
+        "column": "2027 Q3",
+        "value": "23.7",
+        "unit": "gigawatts at end of period"
+      },
+      {
+        "section": "Electric power sector",
+        "row": "Nuclear",
+        "column": "2026 Q4",
+        "value": "97.6",
+        "unit": "gigawatts at end of period"
+      },
+      {
+        "section": "Electric power sector",
+        "row": "Battery storage",
+        "column": "2027",
+        "value": "91.7",
+        "unit": "gigawatts at end of period"
+      },
+      {
+        "section": "Industrial and commercial sectors > Fossil fuel energy sources",
+        "row": "Natural gas",
+        "column": "2026 Q4",
+        "value": "18.3",
+        "unit": "gigawatts at end of period"
+      },
+      {
+        "section": "Industrial and commercial sectors > Fossil fuel energy sources",
+        "row": "Coal",
+        "column": "2025 Q1",
+        "value": "1.4",
+        "unit": "gigawatts at end of period"
+      },
+      {
+        "section": "Industrial and commercial sectors > Fossil fuel energy sources",
+        "row": "Other fossil gases",
+        "column": "2025 Q3",
+        "value": "1.5",
+        "unit": "gigawatts at end of period"
+      },
+      {
+        "section": "Industrial and commercial sectors > Renewable energy sources",
+        "row": "Wind",
+        "column": "2027",
+        "value": "0.1",
+        "unit": "gigawatts at end of period"
+      },
+      {
+        "section": "Industrial and commercial sectors > Renewable energy sources",
+        "row": "Conventional hydroelectric",
+        "column": "2025",
+        "value": "0.3",
+        "unit": "gigawatts at end of period"
+      },
+      {
+        "section": "Industrial and commercial sectors",
+        "row": "Battery storage",
+        "column": "2025 Q1",
+        "value": "0.1",
+        "unit": "gigawatts at end of period"
+      },
+      {
+        "section": "Small-scale solar photovoltaic capacity",
+        "row": "All sectors total",
+        "column": "2025 Q1",
+        "value": "54.6",
+        "unit": "gigawatts at end of period"
+      },
+      {
+        "section": "Small-scale solar photovoltaic capacity",
+        "row": "Residential sector",
+        "column": "2026 Q2",
+        "value": "42.3",
+        "unit": "gigawatts at end of period"
+      },
+      {
+        "section": "Small-scale solar photovoltaic capacity",
+        "row": "Industrial sector",
+        "column": "2025 Q1",
+        "value": "2.8",
+        "unit": "gigawatts at end of period"
+      },
+      {
+        "section": "Small-scale solar photovoltaic capacity",
+        "row": "Industrial sector",
+        "column": "2027",
+        "value": "3.4",
+        "unit": "gigawatts at end of period"
+      }
+    ]
+  }
+]
