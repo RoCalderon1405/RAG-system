@@ -22,6 +22,7 @@ check-corpus:
 
 # Scores the PDF readers against data/reference_tables.json. Docling takes about 10 minutes.
 READER_ENV = uv run --no-project --python 3.12 --with psutil==7.2.2
+compare-readers: export PYTHONPATH = backend
 compare-readers:
 	$(READER_ENV) --with pdfplumber==0.11.11 python evals/pdf_readers/compare.py pdfplumber-default
 	$(READER_ENV) --with pdfplumber==0.11.11 python evals/pdf_readers/compare.py pdfplumber-aligned
