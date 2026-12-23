@@ -45,7 +45,7 @@ def read_page(page: Page) -> Table | None:
 
 def build_table(words: list[Word], page: int) -> Table | None:
     """Rebuild the table of a page from the position of its words."""
-    lines = _lines(words)
+    lines = group_lines(words)
     edges = _column_edges(lines)
     data = [i for i, line in enumerate(lines) if len(_numbers(line, edges)) >= 2]
     if len(edges) < 2 or len(data) < 2:
@@ -66,8 +66,8 @@ def clean(text: str) -> str:
     return re.sub(r"\s*\.{2,}$|(\s\.)+$", "", text)
 
 
-def _lines(words: list[Word]) -> list[Line]:
-    lines: list[Line] = []
+def group_lines[W: Word](words: list[W]) -> list[list[W]]:
+    lines: list[list[W]] = []
     for word in sorted(words, key=lambda w: w["bottom"]):
         height = word["bottom"] - word["top"]
         if lines and word["bottom"] - lines[-1][-1]["bottom"] < height * 0.3:

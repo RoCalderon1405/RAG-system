@@ -14,3 +14,20 @@ class Table:
     page: int  # page of the PDF file, starting at 1
     columns: tuple[str, ...]
     rows: tuple[TableRow, ...]
+
+
+@dataclass(frozen=True)
+class Paragraph:
+    text: str
+    page: int  # page where it starts
+
+
+@dataclass(frozen=True)
+class Section:
+    title: str
+    subtitle: str  # "" for the text placed directly under the title
+    paragraphs: tuple[Paragraph, ...]
+
+
+class UnreadableReportError(Exception):
+    """The layout of the report is not the one the reader knows."""
