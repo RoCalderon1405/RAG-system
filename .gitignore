@@ -21,10 +21,10 @@ coverage/
 # Corpus: rebuilt with `make download-corpus` (see data/README.md)
 data/corpus/
 
-# Local AI tooling: machine state and installed third-party skills
+# Local AI tooling: machine state. Our own skills are committed; the installed
+# third-party ones are ignored by name at the end of this file.
 .rsc/
 .rsc.json
-.claude/skills/
 .claude/settings.local.json
 .worktrees/
 
