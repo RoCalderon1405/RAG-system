@@ -15,6 +15,7 @@ ChunkType = Literal["text", "table"]
 
 MAX_TOKENS = 500  # starting size of a child; tuned in phase 3
 MAX_OVERLAP = 150  # a longer paragraph is not repeated in the next child
+MIN_ROWS = 3  # a shorter last piece of a group stays with the previous child
 SAME_INDENT = 2  # points
 UNITS = re.compile(
     r"\(([^()]*\b(?:dollars|cents|thousands?|millions?|billion|quadrillion|gigawatts|index)\b[^()]*)\)",
@@ -98,6 +99,11 @@ def split_table(table: Table) -> Parent:
                 lines.append(row.line)
                 continue
         groups.append((row.headings, [row.line]))
+    for i in range(len(groups) - 1, 0, -1):
+        (headings, lines), (previous, previous_lines) = groups[i], groups[i - 1]
+        if headings == previous and len(lines) < MIN_ROWS:
+            previous_lines.extend(lines)
+            del groups[i]
     every_line = [_line(row.label, row.values) for row in table.rows]
     return Parent(
         "table",

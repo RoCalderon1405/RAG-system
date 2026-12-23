@@ -77,6 +77,23 @@ def test_a_long_group_is_cut_between_rows_and_loses_none() -> None:
     assert found == [f"| Region {i} | 1.10 | 2.20 |" for i in range(100)]
 
 
+def test_the_last_one_or_two_rows_of_a_cut_group_stay_with_the_previous_child() -> None:
+    def rows_per_child(total: int) -> list[int]:
+        rows = [row(f"Region {i:02}", 28) for i in range(total)]
+        children = split_table(table(FUELS, *rows)).children
+        return [child.content.count("Region") for child in children]
+
+    full, rest = next(sizes for n in range(1, 99) if len(sizes := rows_per_child(n)) == 2)
+    assert rest == 3
+    assert rows_per_child(full + 2) == [full + 2]
+
+
+def test_a_short_group_is_not_joined_to_another_subheading() -> None:
+    weather = TableRow("Weather", (), 20)
+    children = split_table(table(FUELS, row("Gasoline", 28), weather, row("Days", 28))).children
+    assert len(children) == 2
+
+
 def test_long_text_is_cut_between_paragraphs_with_a_short_overlap() -> None:
     texts = [f"{i} {PROSE}" for i in range(6)]
     paragraphs = tuple(Paragraph(text, 9 + i, 10 + i) for i, text in enumerate(texts))
